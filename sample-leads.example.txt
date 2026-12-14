@@ -1,0 +1,3 @@
+Name,Company,Role,Relevance,Evidence,URL,Priority,Email
+Alex Example,Example AI,Engineering Manager,"TypeScript, RAG, agent orchestration",Unverified prospect,,A,
+Jordan Example,Sample Systems,AI Platform Lead,"MCP, evaluation, observability",Unverified prospect,,B,
